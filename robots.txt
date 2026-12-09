@@ -1,0 +1,53 @@
+User-agent: Yandex
+Disallow: /admin.php
+Disallow: /cabinet.php
+Disallow: /logout.php
+Disallow: /get_available_slots.php
+Disallow: /admin_actions.php
+Disallow: /booking_modal.php
+Disallow: /config/
+Disallow: /includes/
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+Clean-param: tab /admin.php
+Clean-param: status /cabinet.php
+
+User-agent: YandexImages
+Allow: /assets/images/
+Disallow: /config/
+Disallow: /includes/
+
+
+User-agent: Googlebot
+Disallow: /admin.php
+Disallow: /cabinet.php
+Disallow: /logout.php
+Disallow: /get_available_slots.php
+Disallow: /admin_actions.php
+Disallow: /booking_modal.php
+Disallow: /config/
+Disallow: /includes/
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+
+User-agent: Googlebot-Image
+Allow: /assets/images/
+Disallow: /config/
+Disallow: /includes/
+
+User-agent: *
+Disallow: /admin.php
+Disallow: /cabinet.php
+Disallow: /logout.php
+Disallow: /get_available_slots.php
+Disallow: /admin_actions.php
+Disallow: /booking_modal.php
+Disallow: /config/
+Disallow: /includes/
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+
+Sitemap: https://medlife.ru/sitemap.xml
