@@ -29,7 +29,21 @@
   margin: 0;
   padding: 0;
 }
-
+.newsletter-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 34rem;
+  margin: 1.5rem auto 0;
+}
+.newsletter-form label { display: grid; gap: .4rem; }
+.newsletter-form input:not([type="checkbox"]) {
+  width: 100%; padding: .75rem; border: 1px solid var(--line);
+  border-radius: .5rem; font: inherit; box-sizing: border-box;
+}
+.newsletter-form .newsletter-consent {
+  grid-template-columns: auto 1fr; align-items: baseline; gap: .65rem;
+}
+.newsletter-form [role="alert"] { color: #962e2e; }
 html {
   scroll-behavior: smooth;
   font-size: 16px;
